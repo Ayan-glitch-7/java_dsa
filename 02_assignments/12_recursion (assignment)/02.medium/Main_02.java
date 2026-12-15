@@ -19,7 +19,6 @@ public class Main_02 {
     // }
 
     // static boolean helper(char[][] board, String word, int r, int c, int i) {
-
     //     // base case
     //     if (i == word.length()) {
     //         return true;
@@ -33,7 +32,8 @@ public class Main_02 {
     //     if (board[r][c] == word.charAt(i)) {
     //         board[r][c] = '#';
 
-    //         boolean found = helper(board, word, r + 1, c, i + 1) || helper(board, word, r, c + 1, i + 1) || helper(board, word, r - 1, c, i + 1) || helper(board, word, r, c - 1, i + 1);
+    //         boolean found = helper(board, word, r + 1, c, i + 1) || helper(board, word, r, c + 1, i + 1)
+    //                 || helper(board, word, r - 1, c, i + 1) || helper(board, word, r, c - 1, i + 1);
 
     //         // backtracking
     //         board[r][c] = word.charAt(i);
