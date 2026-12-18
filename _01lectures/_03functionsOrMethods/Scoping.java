@@ -1,3 +1,5 @@
+package _01lectures._03functionsOrMethods;
+
 public class Scoping {
     public static void main(String[] args) {
         int a = 10;

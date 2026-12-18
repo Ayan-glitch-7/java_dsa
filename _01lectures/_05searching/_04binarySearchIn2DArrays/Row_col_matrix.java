@@ -1,3 +1,5 @@
+package _01lectures._05searching._04binarySearchIn2DArrays;
+
 import java.util.Arrays;
 
 public class Row_col_matrix {

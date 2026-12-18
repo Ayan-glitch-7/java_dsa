@@ -1,3 +1,5 @@
+package _01lectures._10bitwiseOperators;
+
 public class Power {
     public static void main(String[] args) {
         // a is base

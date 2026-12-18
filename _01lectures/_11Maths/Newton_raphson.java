@@ -1,3 +1,5 @@
+package _01lectures._11maths;
+
 public class Newton_raphson {
     public static void main(String[] args) {
         System.out.println(sqrt(40));

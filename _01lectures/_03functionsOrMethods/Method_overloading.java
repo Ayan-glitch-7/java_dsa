@@ -1,3 +1,5 @@
+package _01lectures._03functionsOrMethods;
+
 public class Method_overloading {
     public static void main(String[] args) {
         fun(67);

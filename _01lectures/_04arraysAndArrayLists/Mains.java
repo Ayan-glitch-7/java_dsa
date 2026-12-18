@@ -1,3 +1,5 @@
+package _01lectures._04arraysAndArrayLists;
+
 public class Mains {
     public static void main(String[] args) {
 

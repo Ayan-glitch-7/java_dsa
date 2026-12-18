@@ -1,3 +1,5 @@
+package _01lectures._12recursion._02recursion;
+
 public class Passing_numbers {
     public static void main(String[] args) {
         fun(5);

@@ -1,3 +1,5 @@
+package _01lectures._12recursion._05recursion;
+
 import java.util.Arrays;
 
 public class Merge_sort {

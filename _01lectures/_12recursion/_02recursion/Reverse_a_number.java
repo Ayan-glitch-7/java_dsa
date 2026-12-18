@@ -1,3 +1,5 @@
+package _01lectures._12recursion._02recursion;
+
 public class Reverse_a_number {
     public static void main(String[] args) {
         System.out.println(reverse2(1234));

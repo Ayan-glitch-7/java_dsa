@@ -1,3 +1,5 @@
+package _01lectures._11maths;
+
 public class Sieve_of_eratosthenes {
     public static void main(String[] args) {
         int n = 40;

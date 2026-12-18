@@ -1,3 +1,5 @@
+package _01lectures._06sorting._01bubbleSortAlgorithm;
+
 import java.util.Arrays;
 
 public class Main {

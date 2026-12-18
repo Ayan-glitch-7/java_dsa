@@ -1,3 +1,5 @@
+package _01lectures._10bitwiseOperators;
+
 public class Count_set_bits {
     public static void main(String[] args) {
         int n = 29;

@@ -1,3 +1,5 @@
+package _01lectures._05searching._03binarySearchQuestions;
+
 public class Floor_of_a_number {
     public static void main(String[] args) {
 

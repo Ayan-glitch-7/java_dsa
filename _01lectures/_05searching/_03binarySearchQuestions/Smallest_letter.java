@@ -1,3 +1,5 @@
+package _01lectures._05searching._03binarySearchQuestions;
+
 public class Smallest_letter {
     public static void main(String[] args) {
 

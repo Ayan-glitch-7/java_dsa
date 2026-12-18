@@ -1,3 +1,5 @@
+package _01lectures._07stringsAndStringBuilder;
+
 public class String_palindrome {
     public static void main(String[] args) {
         String str = "abcdcba";

@@ -1,3 +1,5 @@
+package _01lectures._10bitwiseOperators;
+
 public class Flip_image {
     public static void main(String[] args) {
 

@@ -1,3 +1,5 @@
+package _01lectures._05searching._03binarySearchQuestions;
+
 public class Rotated_sorted_array {
     public static void main(String[] args) {
 

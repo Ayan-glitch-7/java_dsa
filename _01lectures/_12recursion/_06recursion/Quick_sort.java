@@ -1,3 +1,5 @@
+package _01lectures._12recursion._06recursion;
+
 import java.util.Arrays;
 
 public class Quick_sort {

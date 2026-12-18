@@ -1,3 +1,5 @@
+package _01lectures._03functionsOrMethods;
+
 public class Arguments_sum {
     public static void main(String[] args) {
         int ans = sum(20, 30);

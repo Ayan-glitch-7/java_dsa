@@ -1,3 +1,5 @@
+package _01lectures._12recursion._08recursion;
+
 public class Permutation_count {
     public static void main(String[] args) {
         System.out.println(permutationCount("", "abcd"));

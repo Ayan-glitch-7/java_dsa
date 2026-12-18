@@ -1,3 +1,5 @@
+package _01lectures._10bitwiseOperators;
+
 public class No_of_digits {
     public static void main(String[] args) {
         int n = 10;

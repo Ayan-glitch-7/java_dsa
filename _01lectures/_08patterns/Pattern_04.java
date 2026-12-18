@@ -1,3 +1,5 @@
+package _01lectures._08patterns;
+
 public class Pattern_04 {
     public static void main(String[] args) {
         pattern(5);

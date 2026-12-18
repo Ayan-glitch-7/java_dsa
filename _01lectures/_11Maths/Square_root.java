@@ -1,3 +1,5 @@
+package _01lectures._11maths;
+
 public class Square_root {
     public static void main(String[] args) {
         double ans = sqrt(40, 3);

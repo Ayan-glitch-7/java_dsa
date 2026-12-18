@@ -1,3 +1,5 @@
+package _01lectures._05searching._01linearSearchAlgorithm;
+
 public class Numbers_with_even_number_of_digits {
     public static void main(String[] args) {
 

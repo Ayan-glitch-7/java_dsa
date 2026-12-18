@@ -1,3 +1,5 @@
+package _01lectures._05searching._01linearSearchAlgorithm;
+
 public class Find_min_number {
     public static void main(String[] args) {
         int[] nums = { 3, 4, 65, -2, 63, 76, 43, 66, 0 };

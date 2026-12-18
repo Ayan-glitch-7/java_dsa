@@ -1,3 +1,5 @@
+package _01lectures._12recursion._03recursion;
+
 public class Rotated_binary_search {
     public static void main(String[] args) {
         int[] arr = { 5, 6, 1, 2, 3, 4 };

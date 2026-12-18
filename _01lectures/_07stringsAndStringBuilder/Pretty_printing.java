@@ -1,3 +1,5 @@
+package _01lectures._07stringsAndStringBuilder;
+
 public class Pretty_printing {
     public static void main(String[] args) {
         float a = 453.1274f;

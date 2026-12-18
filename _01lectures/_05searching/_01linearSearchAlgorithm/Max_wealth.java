@@ -1,3 +1,5 @@
+package _01lectures._05searching._01linearSearchAlgorithm;
+
 public class Max_wealth {
     public static void main(String[] args) {
 

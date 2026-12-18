@@ -1,3 +1,5 @@
+package _01lectures._12recursion._04recursion;
+
 public class Triangle_1 {
     public static void main(String[] args) {
         triangle(4, 0);

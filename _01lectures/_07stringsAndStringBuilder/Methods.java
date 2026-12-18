@@ -1,3 +1,5 @@
+package _01lectures._07stringsAndStringBuilder;
+
 import java.util.Arrays;
 
 public class Methods {

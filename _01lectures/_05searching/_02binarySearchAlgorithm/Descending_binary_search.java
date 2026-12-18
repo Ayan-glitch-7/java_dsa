@@ -1,3 +1,5 @@
+package _01lectures._05searching._02binarySearchAlgorithm;
+
 public class Descending_binary_search {
     public static void main(String[] args) {
 

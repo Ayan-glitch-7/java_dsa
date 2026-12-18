@@ -1,3 +1,5 @@
+package _01lectures._12recursion._02recursion;
+
 public class Sum_of_n_numbers {
     public static void main(String[] args) {
         System.out.println(sum(100));

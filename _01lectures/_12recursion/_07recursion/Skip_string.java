@@ -1,3 +1,5 @@
+package _01lectures._12recursion._07recursion;
+
 public class Skip_string {
     public static void main(String[] args) {
         String ans = skipApple("baccdappledadc");

@@ -1,3 +1,5 @@
+package _01lectures._03functionsOrMethods;
+
 import java.util.Arrays;
 
 public class Change_value {

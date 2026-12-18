@@ -1,3 +1,5 @@
+package _01lectures._06sorting._04cyclicSortAlgorithm;
+
 public class Duplicate_number {
     public static void main(String[] args) {
         int[] arr = { 3, 1, 3, 4, 2 };

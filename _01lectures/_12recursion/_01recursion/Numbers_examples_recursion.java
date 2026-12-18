@@ -1,3 +1,5 @@
+package _01lectures._12recursion._01recursion;
+
 public class Numbers_examples_recursion {
     public static void main(String[] args) {
         // write a function that takes in a number and prints it

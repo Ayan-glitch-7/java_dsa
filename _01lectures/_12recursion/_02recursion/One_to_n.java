@@ -1,3 +1,5 @@
+package _01lectures._12recursion._02recursion;
+
 public class One_to_n {
     public static void main(String[] args) {
         print(5);

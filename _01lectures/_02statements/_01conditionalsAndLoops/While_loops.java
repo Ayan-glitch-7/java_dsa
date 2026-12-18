@@ -1,3 +1,5 @@
+package _01lectures._02statements._01conditionalsAndLoops;
+
 public class While_loops {
     public static void main(String[] args) {
 

@@ -1,3 +1,5 @@
+package _01lectures._05searching._03binarySearchQuestions;
+
 public class First_and_last_position {
     public static void main(String[] args) {
 

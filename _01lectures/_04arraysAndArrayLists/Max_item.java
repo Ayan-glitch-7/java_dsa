@@ -1,3 +1,5 @@
+package _01lectures._04arraysAndArrayLists;
+
 public class Max_item {
     public static void main(String[] args) {
 

@@ -1,3 +1,5 @@
+package _01lectures._03functionsOrMethods;
+
 public class Shadowing {
     static int x = 99; // this will be shadowed at line 6
 

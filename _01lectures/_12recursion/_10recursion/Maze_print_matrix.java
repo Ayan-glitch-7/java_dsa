@@ -1,3 +1,5 @@
+package _01lectures._12recursion._10recursion;
+
 import java.util.Arrays;
 
 public class Maze_print_matrix {

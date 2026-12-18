@@ -1,3 +1,5 @@
+package _01lectures._05searching._03binarySearchQuestions;
+
 public class Peak_index_in_mountain_array {
     public static void main(String[] args) {
 

@@ -1,3 +1,5 @@
+package _01lectures._12recursion._11recursion;
+
 public class Soduko_solver {
     public static void main(String[] args) {
         int[][] board = {

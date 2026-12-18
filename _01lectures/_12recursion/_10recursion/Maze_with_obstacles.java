@@ -1,3 +1,5 @@
+package _01lectures._12recursion._10recursion;
+
 public class Maze_with_obstacles {
     public static void main(String[] args) {
         boolean[][] board = {

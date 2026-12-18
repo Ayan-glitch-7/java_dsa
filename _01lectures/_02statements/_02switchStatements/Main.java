@@ -1,3 +1,5 @@
+package _01lectures._02statements._02switchStatements;
+
 import java.util.Scanner;
 
 public class Main {

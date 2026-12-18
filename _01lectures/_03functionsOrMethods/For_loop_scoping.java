@@ -1,3 +1,5 @@
+package _01lectures._03functionsOrMethods;
+
 public class For_loop_scoping {
     public static void main(String[] args) {
 

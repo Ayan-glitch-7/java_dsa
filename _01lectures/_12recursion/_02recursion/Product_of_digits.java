@@ -1,3 +1,5 @@
+package _01lectures._12recursion._02recursion;
+
 public class Product_of_digits {
     public static void main(String[] args) {
         System.out.println(prodDigits(1342));

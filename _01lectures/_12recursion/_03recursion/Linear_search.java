@@ -1,3 +1,5 @@
+package _01lectures._12recursion._03recursion;
+
 public class Linear_search {
     public static void main(String[] args) {
         int[] arr = { 12, 8, 6, 7, 9, 11 };

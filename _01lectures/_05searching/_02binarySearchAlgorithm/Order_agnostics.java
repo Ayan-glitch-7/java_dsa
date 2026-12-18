@@ -1,3 +1,5 @@
+package _01lectures._05searching._02binarySearchAlgorithm;
+
 public class Order_agnostics {
     public static void main(String[] args) {
 

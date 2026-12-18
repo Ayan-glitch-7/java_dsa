@@ -1,3 +1,5 @@
+package _01lectures._06sorting._03insertionSortAlgorithm;
+
 import java.util.Arrays;
 
 public class Main {

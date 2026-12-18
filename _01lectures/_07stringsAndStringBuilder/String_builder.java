@@ -1,3 +1,5 @@
+package _01lectures._07stringsAndStringBuilder;
+
 public class String_builder {
     public static void main(String[] args) {
         StringBuilder builder = new StringBuilder();

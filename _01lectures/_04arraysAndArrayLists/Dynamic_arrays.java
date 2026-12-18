@@ -1,3 +1,5 @@
+package _01lectures._04arraysAndArrayLists;
+
 public class Dynamic_arrays {
     public static void main(String[] args) {
         int[][] arr = {

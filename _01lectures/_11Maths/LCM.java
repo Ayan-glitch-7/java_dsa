@@ -1,3 +1,5 @@
+package _01lectures._11maths;
+
 public class LCM {
     public static void main(String[] args) {
         System.out.println(lcm(3, 8));

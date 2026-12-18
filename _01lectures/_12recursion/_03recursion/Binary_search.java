@@ -1,3 +1,5 @@
+package _01lectures._12recursion._03recursion;
+
 public class Binary_search {
     public static void main(String[] args) {
         int[] arr = { 1, 3, 5, 7, 9 };

@@ -1,3 +1,5 @@
+package _01lectures._12recursion._02recursion;
+
 public class Factorial {
     public static void main(String[] args) {
         System.out.println(fact(5));

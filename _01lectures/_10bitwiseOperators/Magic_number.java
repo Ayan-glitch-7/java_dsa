@@ -1,3 +1,5 @@
+package _01lectures._10bitwiseOperators;
+
 public class Magic_number {
     public static void main(String[] args) {
         int n = 5;

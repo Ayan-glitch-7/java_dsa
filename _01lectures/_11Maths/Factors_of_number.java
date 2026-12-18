@@ -1,3 +1,5 @@
+package _01lectures._11maths;
+
 public class Factors_of_number {
     public static void main(String[] args) {
         factors(20);

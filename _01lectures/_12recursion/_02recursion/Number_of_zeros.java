@@ -1,3 +1,5 @@
+package _01lectures._12recursion._02recursion;
+
 public class Number_of_zeros {
     public static void main(String[] args) {
         System.out.println(count(10010001));

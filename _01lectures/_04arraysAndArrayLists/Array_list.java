@@ -1,3 +1,5 @@
+package _01lectures._04arraysAndArrayLists;
+
 import java.util.ArrayList;
 import java.util.Scanner;
 

@@ -1,3 +1,5 @@
+package _01lectures._05searching._03binarySearchQuestions;
+
 public class Position_in_infinite_array {
     public static void main(String[] args) {
         int[] arr = { 3, 5, 7, 9, 10, 90, 100, 130, 140, 160, 170 };

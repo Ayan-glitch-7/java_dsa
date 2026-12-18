@@ -1,3 +1,5 @@
+package _01lectures._12recursion._02recursion;
+
 public class Palindrome {
     public static void main(String[] args) {
         System.out.println(palin(123321));

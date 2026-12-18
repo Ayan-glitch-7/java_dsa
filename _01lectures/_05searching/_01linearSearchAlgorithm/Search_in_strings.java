@@ -1,3 +1,5 @@
+package _01lectures._05searching._01linearSearchAlgorithm;
+
 import java.util.Arrays;
 
 public class Search_in_strings {

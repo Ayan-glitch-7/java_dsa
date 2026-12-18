@@ -1,3 +1,5 @@
+package _01lectures._11maths;
+
 public class GCD {
     public static void main(String[] args) {
         System.out.println(gcd(4, 8));
