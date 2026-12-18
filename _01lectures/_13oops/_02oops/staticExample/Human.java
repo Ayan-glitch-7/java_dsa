@@ -1,3 +1,5 @@
+package _01lectures._13oops._02oops.staticExample;
+
 public class Human {
     int age;
     String name;

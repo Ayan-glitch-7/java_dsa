@@ -1,5 +1,9 @@
+package _01lectures._13oops._02oops.intro;
+
 public class Greeting {
     public static void main(String[] args) {
         System.out.println("hello");
+
+        Message.message();
     }
 }
