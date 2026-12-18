@@ -1,4 +1,4 @@
-/* LEETCODE (# 1486) */
+/* LEETCODE (# 486) */
 
 public class Main_18 {
     // public boolean predictTheWinner(int[] nums) {
