@@ -1,3 +1,5 @@
+package _01lectures._02statements._01conditionalsAndLoops;
+
 import java.util.Scanner;
 
 public class Counting_occurences {

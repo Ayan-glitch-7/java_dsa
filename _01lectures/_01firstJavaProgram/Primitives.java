@@ -1,3 +1,5 @@
+package _01lectures._01firstJavaProgram;
+
 public class Primitives {
     public static void main(String[] args) {
         int roll_no = 10;

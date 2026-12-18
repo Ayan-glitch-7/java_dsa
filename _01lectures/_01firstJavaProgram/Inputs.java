@@ -1,3 +1,4 @@
+package _01lectures._01firstJavaProgram;
 
 import java.util.Scanner;
 
