@@ -1,4 +1,4 @@
-package _01lectures._13oops._02oops._intro;
+package _01lectures._13oops._02oops._01Intro;
 
 public class Message {
     public static void main(String[] args) {
