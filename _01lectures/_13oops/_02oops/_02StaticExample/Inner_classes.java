@@ -1,4 +1,4 @@
-package _01lectures._13oops._02oops._02StaticExample;
+package _01lectures._13oops._02oops._02staticExample;
 
 // outside classes cannot be static
 public class Inner_classes {

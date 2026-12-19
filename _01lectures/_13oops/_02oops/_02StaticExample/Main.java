@@ -1,4 +1,4 @@
-package _01lectures._13oops._02oops._02StaticExample;
+package _01lectures._13oops._02oops._02staticExample;
 
 public class Main {
     public static void main(String[] args) {
@@ -25,8 +25,7 @@ public class Main {
     // this is not dependent on objects
     static void fun() {
         // greet();
-        // you can't use this because it requires an instance
-        // but the function you are using it in does not depend on instance
+        // you can't use this because it requires an instance but the function you are using it in does not depend on instance
 
         // you can't access non-static stuff without referencing their instances in a
         // static context

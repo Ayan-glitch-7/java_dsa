@@ -1,4 +1,4 @@
-package _01lectures._13oops._02oops._02StaticExample;
+package _01lectures._13oops._02oops._02staticExample;
 
 public class Human {
     int age;

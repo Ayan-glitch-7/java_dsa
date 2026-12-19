@@ -1,4 +1,4 @@
-package _01lectures._13oops._02oops._03Singleton;
+package _01lectures._13oops._02oops._03singleton;
 
 public class Singleton {
     private Singleton() {

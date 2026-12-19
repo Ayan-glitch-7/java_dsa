@@ -1,12 +1,11 @@
-package _01lectures._13oops._02oops._02StaticExample;
+package _01lectures._13oops._02oops._02staticExample;
 
 // this is a demo to show initialization of static variables
 public class Static_block {
     static int a = 4;
     static int b;
 
-    // will once run once when the first object is created i.e. when the class is
-    // loaded for the first time
+    // will once run once when the first object is created i.e. when the class is loaded for the first time
     static {
         System.out.println("i am in a static block");
         b = a * 5;
