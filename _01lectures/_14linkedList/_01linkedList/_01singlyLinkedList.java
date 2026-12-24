@@ -1,12 +1,12 @@
 package _01lectures._14linkedList._01linkedList;
 
-public class _01linkedList {
+public class _01singlyLinkedList {
     private Node head;
     private Node tail;
 
     private int size;
 
-    public _01linkedList() {
+    public _01singlyLinkedList() {
         this.size = 0;
     }
 
